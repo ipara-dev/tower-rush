@@ -1,0 +1,13 @@
+{
+  "name": "tower-rush",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Browser tower defense game. No build step, no dependencies.",
+  "type": "module",
+  "scripts": {
+    "start": "node serve.cjs",
+    "test": "node verify.cjs",
+    "balance": "node tools/balance.js"
+  },
+  "engines": {"node": ">=18"}
+}
